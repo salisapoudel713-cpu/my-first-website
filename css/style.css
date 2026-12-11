@@ -1,0 +1,19 @@
+body{
+    background-color:lightblue;
+    font-family:Arial, sans-serif;
+    margin:30px;
+}
+h1{
+    color:darkblue;
+    text-align:center;
+}
+h2{
+    color:purple;
+}
+p{
+    font-size: 18px;
+    color:darkgreen;
+}
+img{
+    border-radius:10px;
+}
