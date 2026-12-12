@@ -17,3 +17,13 @@ p{
 img{
     border-radius:10px;
 }
+/*additional styling */
+h1{
+    letter-spacing: 1px;
+}
+p{
+    line-height:1.6;
+}
+img{
+    max-width:100%;
+}
